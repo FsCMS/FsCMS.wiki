@@ -5,6 +5,7 @@
 * HttpListener (raw configuration)
 * Suave.IO
 * Kestrel
+* Nowin
 * IIS
 * NOTE: Should be able to run on all these by leveraging OWIN
 
