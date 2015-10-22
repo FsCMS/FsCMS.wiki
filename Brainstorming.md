@@ -49,6 +49,10 @@
         * angularjs
         * (material-based JS library *look up name*)
         * WebSharper
+* Pull vs. Push
+    * HTTP = pull
+    * WebSockets (and others) = push
+    * Should we favor one over the other?
 
 ## Application Flow ##
 1. Front-end library would handle calls to API
