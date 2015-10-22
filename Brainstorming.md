@@ -27,7 +27,7 @@
   - application/collection+json
   - Others?
 * Custom media type
-* Either of the previous 2 as [WebPack](http://www.bizcoder.com/webpack)s
+* Either of the previous 2 as [WebPack](http://www.bizcoder.com/webpack)s ([example](https://github.com/darrelmiller/WebPackSample))
 
 ## Templating ##
 * WebSharper (includes a very nice type provider for this)
